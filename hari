@@ -1,0 +1,22 @@
+# List to store 10 member details
+members = [
+    {"ID": 1, "Name": "Arun", "Age": 20, "Department": "AI&DS"},
+    {"ID": 2, "Name": "Bala", "Age": 21, "Department": "CSE"},
+    {"ID": 3, "Name": "Charan", "Age": 19, "Department": "ECE"},
+    {"ID": 4, "Name": "Divya", "Age": 20, "Department": "IT"},
+    {"ID": 5, "Name": "Esha", "Age": 22, "Department": "EEE"},
+    {"ID": 6, "Name": "Farhan", "Age": 21, "Department": "MECH"},
+    {"ID": 7, "Name": "Gokul", "Age": 20, "Department": "CIVIL"},
+    {"ID": 8, "Name": "Harini", "Age": 19, "Department": "AI&DS"},
+    {"ID": 9, "Name": "Ishwar", "Age": 22, "Department": "CSE"},
+    {"ID": 10, "Name": "Jeeva", "Age": 20, "Department": "IT"}
+]
+
+# Display member details
+print("----- Member Details -----")
+for member in members:
+    print("ID:", member["ID"])
+    print("Name:", member["Name"])
+    print("Age:", member["Age"])
+    print("Department:", member["Department"])
+    print("--------------------------")
